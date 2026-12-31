@@ -1,12 +1,11 @@
 {
-    "version":  "5.1.0",
-    "datei":  "AbiLauncher-5.1.0.exe",
-    "sha256":  "0F0EDD002449436FC9D0CC4C8EF9C44FF4C577F18F6928BCAE9A8B6C92585AE6",
-    "groesse":  1902592,
+    "version":  "5.1.1",
+    "datei":  "AbiLauncher-5.1.1.exe",
+    "sha256":  "F1078604C1BDD9ABB2338DB7CB3219625D308DB26023A904864A38915DB6386D",
+    "groesse":  1903104,
     "neu":  [
-                "Profile: jedes hat eigene Mods, Welten, Server und Einstellungen. Wechseln kannst du links oben",
-                "Modpacks von Modrinth suchen und mit einem Klick als eigenes Profil installieren",
-                "Stoppen: beende Minecraft direkt im Launcher, deine Welt wird dabei gespeichert",
-                "Logs: sieh live, was Minecraft meldet, mit Filter für Warnungen und Fehler, Suche und Kopieren"
+                "Behoben: Der Launcher blieb manchmal auf „läuft“ stehen, obwohl Minecraft schon zu war",
+                "Minecraft aus anderen Launchern, zum Beispiel NoRisk, spielt für den Abi Launcher keine Rolle",
+                "Neu seit 5.1: Profile, Modpacks, Stoppen-Knopf und Logs"
             ]
 }

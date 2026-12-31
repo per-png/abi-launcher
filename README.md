@@ -4,7 +4,7 @@
 
 Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, ohne Werbung, mit Dönermann.
 
-## [Version 5.1.0 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-5.1.0.exe)
+## [Version 5.1.1 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-5.1.1.exe)
 
 1. Datei herunterladen und an einen festen Ort legen, zum Beispiel auf den Desktop.
 2. Doppelklicken. Der Launcher ist nicht signiert, deshalb warnt Windows beim ersten Start möglicherweise vor einer unbekannten App.
@@ -12,12 +12,11 @@ Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, 
 
 Spätere Versionen kommen als Update direkt im Launcher.
 
-## Neu in 5.1.0
+## Neu in 5.1.1
 
-- Profile: jedes hat eigene Mods, Welten, Server und Einstellungen. Wechseln kannst du links oben
-- Modpacks von Modrinth suchen und mit einem Klick als eigenes Profil installieren
-- Stoppen: beende Minecraft direkt im Launcher, deine Welt wird dabei gespeichert
-- Logs: sieh live, was Minecraft meldet, mit Filter für Warnungen und Fehler, Suche und Kopieren
+- Behoben: Der Launcher blieb manchmal auf „läuft“ stehen, obwohl Minecraft schon zu war
+- Minecraft aus anderen Launchern, zum Beispiel NoRisk, spielt für den Abi Launcher keine Rolle
+- Neu seit 5.1: Profile, Modpacks, Stoppen-Knopf und Logs
 
 ## Was er kann
 
