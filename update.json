@@ -1,10 +1,10 @@
 {
-    "version":  "4.1.0",
-    "datei":  "AbiLauncher-4.1.0.exe",
-    "sha256":  "BEC91C91DEF449CF3EB40CD71BE381361F457D23F05F300E2E216A9BA6ABABDC",
-    "groesse":  1022464,
+    "version":  "4.1.1",
+    "datei":  "AbiLauncher-4.1.1.exe",
+    "sha256":  "DD4477A5EC5D258751EA14450239675A1E5CA68BB2ADF2BB763F4036AB310CA9",
+    "groesse":  1025024,
     "neu":  [
-                "Updates kommen jetzt aus dem Internet, auch bei Freunden",
-                "Zum Weitergeben gibt es eine eigene Download-Seite"
+                "Behoben: Der Launcher ging beim Öffnen sofort wieder zu, wenn man angemeldet war",
+                "Nach einem Absturz bietet der Launcher beim nächsten Start zuerst ein Update an"
             ]
 }
