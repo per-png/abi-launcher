@@ -4,7 +4,7 @@
 
 Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, ohne Werbung, mit Dönermann.
 
-## [Version 7.0.0 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-7.0.0.exe)
+## [Version 8.0.0 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-8.0.0.exe)
 
 1. Datei herunterladen und an einen festen Ort legen, zum Beispiel auf den Desktop.
 2. Doppelklicken. Der Launcher ist nicht signiert, deshalb warnt Windows beim ersten Start möglicherweise vor einer unbekannten App.
@@ -12,19 +12,19 @@ Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, 
 
 Spätere Versionen kommen als Update direkt im Launcher.
 
-## Neu in 7.0.0
+## Neu in 8.0.0
 
-- F3 frei anordnen: jede Zeile im Spiel mit der Maus dahin ziehen, wo du sie willst
-- Kleiner Dönermann neben dem Namen von allen, die auch mit Abi Launcher spielen
-- Suche im Client-Menü
-- Fire Height: Höhe und Farbe von Flammen in der Welt und an brennenden Mobs und Spielern
-- Hitbox Tweaks: nur für Spieler, Monster, Tiere und mehr oder für alles, jeweils mit eigener Farbe
-- Partikel: einzeln oder alle aus, mit Suche
-- Kein FPS-Limit mehr, auch nicht durch den Monitor. Im Client-Menü abschaltbar.
+- Mehrere Spiele gleichzeitig: andere Profile, andere Konten oder dasselbe Profil noch einmal
+- Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen.
+- Jedes laufende Spiel hat sein eigenes Log
+- Aufgeräumt: weniger Menüpunkte links, weniger Knöpfe, Seltenes steckt hinter „Mehr“ und „Erweitert“
+- Neues Profil mit nur zwei Angaben: Name und Version
+- Mods suchen: einfach lostippen
 
 ## Was er kann
 
-- Alle Release-Versionen von Minecraft, mit Fabric oder Vanilla
+- Alle Release-Versionen von Minecraft, mit Mods (Fabric) oder ohne
+- Mehrere Spiele gleichzeitig, auch mit verschiedenen Konten, Profilen und Versionen
 - Clips, Videos und Screenshots von jedem Programm auf Tastendruck, 10 Sekunden bis 10 Minuten zurück
 - Profile mit eigenem Bild, eigenen Mods, Paketen, eigener Version und eigenem Arbeitsspeicher, dazu Modpacks von Modrinth mit einem Klick
 - Spiel aus dem Launcher stoppen und Logs live mitlesen

@@ -1,15 +1,14 @@
 {
-    "version":  "7.0.0",
-    "datei":  "AbiLauncher-7.0.0.exe",
-    "sha256":  "9FFD0941A84E80F12BF626720D8BA2566E74A58D647AFDFF19D739E0F9F550B3",
-    "groesse":  2190848,
+    "version":  "8.0.0",
+    "datei":  "AbiLauncher-8.0.0.exe",
+    "sha256":  "E2DC1DF0AD19B2C49BD09779645E5AF4DBF88C6199F095157EC6D7A435C47207",
+    "groesse":  2212864,
     "neu":  [
-                "F3 frei anordnen: jede Zeile im Spiel mit der Maus dahin ziehen, wo du sie willst",
-                "Kleiner Dönermann neben dem Namen von allen, die auch mit Abi Launcher spielen",
-                "Suche im Client-Menü",
-                "Fire Height: Höhe und Farbe von Flammen in der Welt und an brennenden Mobs und Spielern",
-                "Hitbox Tweaks: nur für Spieler, Monster, Tiere und mehr oder für alles, jeweils mit eigener Farbe",
-                "Partikel: einzeln oder alle aus, mit Suche",
-                "Kein FPS-Limit mehr, auch nicht durch den Monitor. Im Client-Menü abschaltbar."
+                "Mehrere Spiele gleichzeitig: andere Profile, andere Konten oder dasselbe Profil noch einmal",
+                "Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen.",
+                "Jedes laufende Spiel hat sein eigenes Log",
+                "Aufgeräumt: weniger Menüpunkte links, weniger Knöpfe, Seltenes steckt hinter „Mehr“ und „Erweitert“",
+                "Neues Profil mit nur zwei Angaben: Name und Version",
+                "Mods suchen: einfach lostippen"
             ]
 }
