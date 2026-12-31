@@ -1,14 +1,13 @@
 {
-    "version":  "8.0.0",
-    "datei":  "AbiLauncher-8.0.0.exe",
-    "sha256":  "E2DC1DF0AD19B2C49BD09779645E5AF4DBF88C6199F095157EC6D7A435C47207",
-    "groesse":  2212864,
+    "version":  "8.0.1",
+    "datei":  "AbiLauncher-8.0.1.exe",
+    "sha256":  "A48FB274251D418C05B24EF79871C732E27F3C874011DBF9B5A4327F95B397A1",
+    "groesse":  2213888,
     "neu":  [
+                "Absturz behoben: Minecraft startet mit Fire Height und Sodium Extra wieder",
                 "Mehrere Spiele gleichzeitig: andere Profile, andere Konten oder dasselbe Profil noch einmal",
-                "Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen.",
-                "Jedes laufende Spiel hat sein eigenes Log",
+                "Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen und hat ein eigenes Log.",
                 "Aufgeräumt: weniger Menüpunkte links, weniger Knöpfe, Seltenes steckt hinter „Mehr“ und „Erweitert“",
-                "Neues Profil mit nur zwei Angaben: Name und Version",
                 "Mods suchen: einfach lostippen"
             ]
 }

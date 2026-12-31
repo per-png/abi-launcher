@@ -4,7 +4,7 @@
 
 Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, ohne Werbung, mit Dönermann.
 
-## [Version 8.0.0 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-8.0.0.exe)
+## [Version 8.0.1 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-8.0.1.exe)
 
 1. Datei herunterladen und an einen festen Ort legen, zum Beispiel auf den Desktop.
 2. Doppelklicken. Der Launcher ist nicht signiert, deshalb warnt Windows beim ersten Start möglicherweise vor einer unbekannten App.
@@ -12,13 +12,12 @@ Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, 
 
 Spätere Versionen kommen als Update direkt im Launcher.
 
-## Neu in 8.0.0
+## Neu in 8.0.1
 
+- Absturz behoben: Minecraft startet mit Fire Height und Sodium Extra wieder
 - Mehrere Spiele gleichzeitig: andere Profile, andere Konten oder dasselbe Profil noch einmal
-- Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen.
-- Jedes laufende Spiel hat sein eigenes Log
+- Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen und hat ein eigenes Log.
 - Aufgeräumt: weniger Menüpunkte links, weniger Knöpfe, Seltenes steckt hinter „Mehr“ und „Erweitert“
-- Neues Profil mit nur zwei Angaben: Name und Version
 - Mods suchen: einfach lostippen
 
 ## Was er kann
