@@ -1,9 +1,15 @@
 {
-    "version":  "4.3.0",
-    "datei":  "AbiLauncher-4.3.0.exe",
-    "sha256":  "F767FE3E5C2F1E210ADCD419ABF1407629505EDEA856F1DCED51C98B55D5F1E1",
-    "groesse":  1526784,
+    "version":  "5.0.0",
+    "datei":  "AbiLauncher-5.0.0.exe",
+    "sha256":  "D57910A5EE6BF01265890041808F80816E76E2C11186E11D9BDF0CD29E8E010B",
+    "groesse":  1826816,
     "neu":  [
-                "Begrüßung vom Dönermann und Kontowechsel im Spiel gibt es jetzt auch für Minecraft 1.21.11 mit Fabric"
+                "Neues Client-Menü im Spiel: Shift rechts drücken, die drei Punkte öffnen die Einstellungen (1.21.11 und 26.4 mit Fabric)",
+                "Zoom, No Clouds, Low Fire mit Vorschau und eigener Farbe, eigenes Fadenkreuz",
+                "Custom Sky mit 12 Himmeln und Realistic Water mit Wellen, Ringen und Spritzern",
+                "12 Kill-Effekte, zum Beispiel Blitz, Geist und Grabstein",
+                "Item Tweaks: jeder Gegenstand bis 5-fach groß, auf dem Boden, im Inventar und in der Hand",
+                "F3 selbst anordnen, dazu Koordinaten, Kompass, CPS, FPS, Ping, TPS und mehr frei verschiebbar",
+                "Fünf Menü-Stile, passend zum Design im Launcher"
             ]
 }
