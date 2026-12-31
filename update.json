@@ -1,11 +1,14 @@
 {
-    "version":  "5.1.1",
-    "datei":  "AbiLauncher-5.1.1.exe",
-    "sha256":  "F1078604C1BDD9ABB2338DB7CB3219625D308DB26023A904864A38915DB6386D",
-    "groesse":  1903104,
+    "version":  "6.0.0",
+    "datei":  "AbiLauncher-6.0.0.exe",
+    "sha256":  "65981B8472E037BCECF7CD77C1438FD5838D51D5C9328D776C6C6D0F2051FF0D",
+    "groesse":  2081792,
     "neu":  [
-                "Behoben: Der Launcher blieb manchmal auf „läuft“ stehen, obwohl Minecraft schon zu war",
-                "Minecraft aus anderen Launchern, zum Beispiel NoRisk, spielt für den Abi Launcher keine Rolle",
-                "Neu seit 5.1: Profile, Modpacks, Stoppen-Knopf und Logs"
+                "Clips: Alt + F8 speichert die letzten Sekunden deines Bildschirms, egal in welchem Programm. Länge von 10 Sekunden bis 10 Minuten, Tasten frei wählbar. Einschalten unter Clips",
+                "Dazu Videos (Alt + F7) und Screenshots (Alt + F6), alles gesammelt, abspielbar und mit einem Klick für Discord kopiert",
+                "Profile kannst du jetzt öffnen: eigenes Bild, Mods, Ressourcenpakete, Shader, Version und Arbeitsspeicher",
+                "Abi begrüßt dich, hilft beim ersten Start und lässt sich anklicken",
+                "Erfolge, Spielzeit der letzten 7 Tage und Tage in Folge",
+                "Startseite mit Jahreszeiten, Kundschaft und Überraschungen"
             ]
 }
