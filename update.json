@@ -1,10 +1,9 @@
 {
-    "version":  "4.2.0",
-    "datei":  "AbiLauncher-4.2.0.exe",
-    "sha256":  "0F82C0AFCB416702F2B9F6E6FC54DFD1418BA8ED24AE25ADE9102799462EB58B",
-    "groesse":  1412096,
+    "version":  "4.3.0",
+    "datei":  "AbiLauncher-4.3.0.exe",
+    "sha256":  "F767FE3E5C2F1E210ADCD419ABF1407629505EDEA856F1DCED51C98B55D5F1E1",
+    "groesse":  1526784,
     "neu":  [
-                "Neues Logo: Der Dönermann ist jetzt glatt und realistisch gezeichnet, auch in der Begrüßung im Spiel",
-                "Behoben: Bei manchen alten Skins war der Spielerkopf schwarz"
+                "Begrüßung vom Dönermann und Kontowechsel im Spiel gibt es jetzt auch für Minecraft 1.21.11 mit Fabric"
             ]
 }
