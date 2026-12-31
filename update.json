@@ -1,13 +1,16 @@
 {
-    "version":  "8.0.1",
-    "datei":  "AbiLauncher-8.0.1.exe",
-    "sha256":  "A48FB274251D418C05B24EF79871C732E27F3C874011DBF9B5A4327F95B397A1",
-    "groesse":  2213888,
+    "version":  "9.0.0",
+    "datei":  "AbiLauncher-9.0.0.exe",
+    "sha256":  "991EB98D157CC419766BD5B2AB6BEFC6C05A1E57C931845D5E68913A2297229D",
+    "groesse":  2513920,
     "neu":  [
-                "Absturz behoben: Minecraft startet mit Fire Height und Sodium Extra wieder",
-                "Mehrere Spiele gleichzeitig: andere Profile, andere Konten oder dasselbe Profil noch einmal",
-                "Die Startseite zeigt, was gerade läuft. Jedes Spiel kannst du einzeln stoppen und hat ein eigenes Log.",
-                "Aufgeräumt: weniger Menüpunkte links, weniger Knöpfe, Seltenes steckt hinter „Mehr“ und „Erweitert“",
-                "Mods suchen: einfach lostippen"
+                "Cosmetics: Dönermann-Skin mit Mütze, Bart und Händen in 3D, Abi-Umhänge und ein Döner für den Rücken",
+                "30 Emotes auf der Taste B, zum Beispiel Dab, Zahnseide und Döner schneiden",
+                "Minecraft im Clean-Look mit eigenem Titelbild und Ladekreis. Oben rechts stellst du auf Vanilla um.",
+                "Weather Changer: Sonne, Regen, Gewitter oder Schnee nur für dich",
+                "Hitbox Tweaks neu: übersichtlich, geht sofort an, auch mit F3 + B",
+                "Rechtsklick öffnet und schließt Einstellungen, Bereiche lassen sich zuklappen",
+                "12 neue Himmel, zum Beispiel Neonstadt, Schwarzes Loch und Döner-Planet",
+                "Dazu: Favoriten, Voreinstellungen, Block-Umriss, Vorrat und Spielzeit"
             ]
 }
