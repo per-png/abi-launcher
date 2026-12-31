@@ -1,15 +1,12 @@
 {
-    "version":  "5.0.0",
-    "datei":  "AbiLauncher-5.0.0.exe",
-    "sha256":  "D57910A5EE6BF01265890041808F80816E76E2C11186E11D9BDF0CD29E8E010B",
-    "groesse":  1826816,
+    "version":  "5.1.0",
+    "datei":  "AbiLauncher-5.1.0.exe",
+    "sha256":  "0F0EDD002449436FC9D0CC4C8EF9C44FF4C577F18F6928BCAE9A8B6C92585AE6",
+    "groesse":  1902592,
     "neu":  [
-                "Neues Client-Menü im Spiel: Shift rechts drücken, die drei Punkte öffnen die Einstellungen (1.21.11 und 26.4 mit Fabric)",
-                "Zoom, No Clouds, Low Fire mit Vorschau und eigener Farbe, eigenes Fadenkreuz",
-                "Custom Sky mit 12 Himmeln und Realistic Water mit Wellen, Ringen und Spritzern",
-                "12 Kill-Effekte, zum Beispiel Blitz, Geist und Grabstein",
-                "Item Tweaks: jeder Gegenstand bis 5-fach groß, auf dem Boden, im Inventar und in der Hand",
-                "F3 selbst anordnen, dazu Koordinaten, Kompass, CPS, FPS, Ping, TPS und mehr frei verschiebbar",
-                "Fünf Menü-Stile, passend zum Design im Launcher"
+                "Profile: jedes hat eigene Mods, Welten, Server und Einstellungen. Wechseln kannst du links oben",
+                "Modpacks von Modrinth suchen und mit einem Klick als eigenes Profil installieren",
+                "Stoppen: beende Minecraft direkt im Launcher, deine Welt wird dabei gespeichert",
+                "Logs: sieh live, was Minecraft meldet, mit Filter für Warnungen und Fehler, Suche und Kopieren"
             ]
 }
