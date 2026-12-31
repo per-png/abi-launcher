@@ -2,52 +2,53 @@
 
 # Abi Launcher
 
-Ein Launcher für Minecraft: Java Edition unter Windows 10 und 11. Ohne Cheats, ohne Werbung, mit Dönermann.
+A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, with a döner man.
 
-## [Version 9.0.0 herunterladen](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-9.0.0.exe)
+## [Download version 10.0.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-10.0.0.exe)
 
-1. Datei herunterladen und an einen festen Ort legen, zum Beispiel auf den Desktop.
-2. Doppelklicken. Der Launcher ist nicht signiert, deshalb warnt Windows beim ersten Start möglicherweise vor einer unbekannten App.
-3. Unten links mit dem eigenen Microsoft-Konto anmelden. Das Konto muss Minecraft: Java Edition besitzen.
+1. Download the file and put it somewhere permanent, for example on your desktop.
+2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
+3. Sign in at the bottom left with your own Microsoft account. The account must own Minecraft: Java Edition.
 
-Spätere Versionen kommen als Update direkt im Launcher.
+Later versions arrive as updates right inside the launcher.
 
-## Neu in 9.0.0
+## New in 10.0.0
 
-- Cosmetics: Dönermann-Skin mit Mütze, Bart und Händen in 3D, Abi-Umhänge und ein Döner für den Rücken
-- 30 Emotes auf der Taste B, zum Beispiel Dab, Zahnseide und Döner schneiden
-- Minecraft im Clean-Look mit eigenem Titelbild und Ladekreis. Oben rechts stellst du auf Vanilla um.
-- Weather Changer: Sonne, Regen, Gewitter oder Schnee nur für dich
-- Hitbox Tweaks neu: übersichtlich, geht sofort an, auch mit F3 + B
-- Rechtsklick öffnet und schließt Einstellungen, Bereiche lassen sich zuklappen
-- 12 neue Himmel, zum Beispiel Neonstadt, Schwarzes Loch und Döner-Planet
-- Dazu: Favoriten, Voreinstellungen, Block-Umriss, Vorrat und Spielzeit
+- Search packs & mods in the game, also by game mode such as Crystal or Bedwars. Packs turn on right away.
+- Customize: recolour any item or block, with suggestions from Abi
+- Realistic weather: rain splashes, the ground gets wet and shiny, snow stays
+- Water with waves and reflections up to 1000 blocks
+- Sound Muffler, Color Tweaks, Fullbright, totem size and zoom speed
+- Confirm to leave with a second click, if you like
+- Everything in English, and 145 languages to choose from for Minecraft
 
-## Was er kann
+## What it can do
 
-- Alle Release-Versionen von Minecraft, mit Mods (Fabric) oder ohne
-- Mehrere Spiele gleichzeitig, auch mit verschiedenen Konten, Profilen und Versionen
-- Clips, Videos und Screenshots von jedem Programm auf Tastendruck, 10 Sekunden bis 10 Minuten zurück
-- Profile mit eigenem Bild, eigenen Mods, Paketen, eigener Version und eigenem Arbeitsspeicher, dazu Modpacks von Modrinth mit einem Klick
-- Spiel aus dem Launcher stoppen und Logs live mitlesen
-- Mehrere Konten, mit Kontowechsel im Spiel (Minecraft 26.4.x und 1.21.11 mit Fabric)
-- Client-Menü im Spiel mit Shift rechts, mit Suche: Zoom, eigener Himmel, realistisches Wasser, Höhe und Farbe von Feuer, Hitboxen, Partikel, FPS ohne Limit, Kill-Effekte, Item-Größen, eigenes F3 zum Ziehen mit der Maus, verschiebbare Anzeigen (26.4.x und 1.21.11 mit Fabric)
-- Cosmetics: Dönermann-Skin mit Mütze und Händen in 3D, Abi-Umhänge, Döner auf dem Rücken und 30 Emotes. Zu sehen für alle in der Nähe, die auch mit Abi Launcher spielen (26.4.x und 1.21.11 mit Fabric)
-- Eigenes Wetter, 23 fertige Himmel und Minecraft im Clean-Look, mit einem Klick wieder Vanilla (26.4.x und 1.21.11 mit Fabric)
-- Kleines Dönermann-Logo neben den Namen von Spielern, die auch mit Abi Launcher spielen (26.4.x und 1.21.11 mit Fabric)
-- Mods, Ressourcenpakete und Shader suchen und installieren
-- Welten sichern und direkt starten, Servern direkt beitreten
-- Abi, der Dönermann, begleitet dich, mit Jahreszeiten, Spielzeit und Erfolgen
-- Farben, Startbild und Größe anpassen
+- All release versions of Minecraft, with mods (Fabric) or without
+- Several games at once, also with different accounts, profiles and versions
+- 145 languages for Minecraft. Launcher and menu are fully translated into English and German, the most important texts into nine more languages
+- Clips, videos and screenshots of any program with one key, 10 seconds to 10 minutes back
+- Profiles with their own picture, mods, packs, version and memory, plus modpacks from Modrinth with one click
+- Stop games from the launcher and read logs live
+- Several accounts, with in-game account switching (Minecraft 26.4.x and 1.21.11 with Fabric)
+- Search, install and turn on resource packs in the game, also by game mode such as Crystal, Mace or Bedwars. Mods too, with an automatic restart
+- Customize: recolour any item or block, or take its look from another pack
+- Client menu on right Shift with search: zoom, fullbright, colours of the whole picture, custom skies, realistic water up to 1000 blocks, realistic rain and snow, own weather, volume for every single sound, totem size, hitboxes, particles, unlimited FPS, kill effects, item sizes, your own F3 and movable HUD
+- Cosmetics: döner man skin with hat and hands in 3D, Abi capes, a döner on your back and 30 emotes. Visible to everyone nearby who also plays with Abi Launcher
+- Search and install mods, resource packs and shaders
+- Back up worlds and start them directly, join servers directly
+- Abi, the döner man, keeps you company, with seasons, play time and achievements
 
-## Anmeldung und Daten
+The in-game features need Minecraft 26.4.x or 1.21.11 with Fabric.
 
-Die Anmeldung läuft über die Seite von Microsoft. Der Launcher sieht das Passwort nicht. Die Zugangsberechtigung bleibt
-verschlüsselt auf dem eigenen PC. Der Launcher sendet keine Nutzungsdaten. Clips sind
-ausgeschaltet, bis man sie einschaltet, und bleiben auf dem eigenen PC.
+## Sign-in and data
 
-Für das Logo neben dem Namen teilt das Spiel dem Server, auf dem man spielt, zusammen mit den Skin-Einstellungen mit,
-dass man Abi Launcher benutzt. Trägt man Cosmetics oder spielt ein Emote, geht auch das auf diesem Weg an den Server und
-von dort an andere Spieler. Beides lässt sich im Client-Menü ausschalten.
+You sign in on Microsoft's own page. The launcher never sees your password. The access token stays encrypted on your own
+PC. The launcher sends no usage data. Clips are off until you turn them on, and stay on your PC. Searches for mods and
+packs go to modrinth.com.
 
-Abi Launcher ist kein offizielles Minecraft-Produkt und nicht mit Mojang oder Microsoft verbunden.
+For the logo next to your name, the game tells the server you play on, together with your skin settings, that you use Abi
+Launcher. If you wear cosmetics or play an emote, that also goes to the server this way and from there to other players.
+Both can be turned off in the client menu.
+
+Abi Launcher is not an official Minecraft product and is not affiliated with Mojang or Microsoft.
