@@ -1,24 +1,28 @@
 {
-    "version":  "10.0.0",
-    "datei":  "AbiLauncher-10.0.0.exe",
-    "sha256":  "5E806B33A2FDBAD7E21182E5D296FFB72CECCED397DAB8D81FF7CDF687A1E4A1",
-    "groesse":  2924032,
+    "version":  "11.0.0",
+    "datei":  "AbiLauncher-11.0.0.exe",
+    "sha256":  "B76CD13626D6C4852ADBE1F9136B1DBA03483EE130F71530E75EE2C0FD552AD8",
+    "groesse":  3226624,
     "neu":  [
-                "Packs \u0026 Mods im Spiel suchen, auch nach Spielmodus wie Crystal oder Bedwars. Pakete sind sofort an.",
-                "Customize: jeden Gegenstand und Block umfärben, mit Vorschlägen von Abi",
-                "Realistisches Wetter: Regen platscht, der Boden wird nass und glänzt, Schnee bleibt liegen",
-                "Wasser mit Wellen und Spiegelung bis 1000 Blöcke",
-                "Sound Muffler, Color Tweaks, Fullbright, Totem-Größe und Zoom-Tempo",
-                "Verlassen erst beim zweiten Klick, wenn du willst",
-                "Alles auf Englisch, und du wählst aus 145 Sprachen für Minecraft"
+                "Neues Döner-Design: dein Skin steht in 3D neben der Dönerbude, mit eigener Pixelschrift, großem Startknopf und Servern mit Ping",
+                "Auto Reconnect: nach einem Kick geht es nach 3, 10, 20 und 20 Sekunden von selbst zurück",
+                "Sky Lyrics: der Text von deinem Spotify-Lied steht am Himmel, in Regenbogenfarben und mit vielen Einstellungen",
+                "Clean Break Animation mit 9 Arten, auch auf Schnee und Wasser zu sehen, und Clean Hit mit 6 Schlagarten",
+                "Schnee und Nässe liegen viel schneller und bis zu 32 Chunks weit",
+                "FPS Tweaks: schaltet Unnötiges ab und stellt beim Ausschalten alles zurück",
+                "Sieben neue neblige und düstere Himmel",
+                "Packs von Modrinth, PVPRP und GitHub, andere Seiten öffnen sich im Browser",
+                "Nach dem Installieren einer Mod startet das Spiel von selbst neu und geht zurück auf den Server"
             ],
     "new":  [
-                "Search packs \u0026 mods in the game, also by game mode such as Crystal or Bedwars. Packs turn on right away.",
-                "Customize: recolour any item or block, with suggestions from Abi",
-                "Realistic weather: rain splashes, the ground gets wet and shiny, snow stays",
-                "Water with waves and reflections up to 1000 blocks",
-                "Sound Muffler, Color Tweaks, Fullbright, totem size and zoom speed",
-                "Confirm to leave with a second click, if you like",
-                "Everything in English, and 145 languages to choose from for Minecraft"
+                "New döner design: your skin stands in 3D next to the döner shop, with our own pixel font, a big play button and servers with ping",
+                "Auto Reconnect: after a kick you go back automatically after 3, 10, 20 and 20 seconds",
+                "Sky Lyrics: the lyrics of your Spotify song appear in the sky, in rainbow colours and with many settings",
+                "Clean Break Animation with 9 styles, visible on snow and water too, and Clean Hit with 6 swing styles",
+                "Snow and wet ground appear much faster and up to 32 chunks away",
+                "FPS Tweaks: turns off what you do not need and restores everything when you turn it off",
+                "Seven new foggy and gloomy skies",
+                "Packs from Modrinth, PVPRP and GitHub, other sites open in your browser",
+                "After installing a mod the game restarts by itself and goes back to the server"
             ]
 }
