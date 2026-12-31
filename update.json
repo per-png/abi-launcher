@@ -1,10 +1,10 @@
 {
-    "version":  "4.1.1",
-    "datei":  "AbiLauncher-4.1.1.exe",
-    "sha256":  "DD4477A5EC5D258751EA14450239675A1E5CA68BB2ADF2BB763F4036AB310CA9",
-    "groesse":  1025024,
+    "version":  "4.2.0",
+    "datei":  "AbiLauncher-4.2.0.exe",
+    "sha256":  "0F82C0AFCB416702F2B9F6E6FC54DFD1418BA8ED24AE25ADE9102799462EB58B",
+    "groesse":  1412096,
     "neu":  [
-                "Behoben: Der Launcher ging beim Öffnen sofort wieder zu, wenn man angemeldet war",
-                "Nach einem Absturz bietet der Launcher beim nächsten Start zuerst ein Update an"
+                "Neues Logo: Der Dönermann ist jetzt glatt und realistisch gezeichnet, auch in der Begrüßung im Spiel",
+                "Behoben: Bei manchen alten Skins war der Spielerkopf schwarz"
             ]
 }
