@@ -1,14 +1,16 @@
 {
-    "version":  "13.3.2",
-    "datei":  "AbiLauncher-13.3.2.exe",
-    "sha256":  "FDCCD0950C23077A5FD2C47537670DCA59EEB007F99D5F4BB2217392B4E19A99",
-    "groesse":  8003584,
+    "version":  "13.4.0",
+    "datei":  "AbiLauncher-13.4.0.exe",
+    "sha256":  "1FB63763200CC20223619BDADB2AE524C81710A413E5F52DD66AF403CC9AAD08",
+    "groesse":  8037888,
     "neu":  [
-                "Sky Lyrics: Die Wörter kommen jetzt im Tempo des Lieds und hinken nicht mehr hinterher",
-                "Sky Lyrics: Die Wörter stehen viel enger zusammen, auch wenn du läufst"
+                "Realistic Weather: Pfützen spiegeln jetzt wirklich, was um dich herum ist, auch Häuser, Spieler und Tiere",
+                "Neu: komplett glänzender Boden, auf Wunsch auch ohne Regen und drinnen",
+                "Unter Dächern hört der nasse Boden nicht mehr eckig auf, sondern läuft weich ein Stück hinein"
             ],
     "new":  [
-                "Sky Lyrics: words now follow the pace of the song and no longer lag behind",
-                "Sky Lyrics: words are much closer together, even while you walk"
+                "Realistic Weather: puddles now really reflect what is around you, including houses, players and animals",
+                "New: completely shiny ground, if you like also without rain and indoors",
+                "Under roofs the wet ground no longer stops with a hard edge but fades in softly"
             ]
 }
