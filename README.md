@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.2.1](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.2.1.exe)
+## [Download version 13.3.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.3.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,10 +14,11 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.2.1
+## New in 13.3.0
 
-- Reconnect is no longer in the Esc menu, only after you were kicked
-- Sky Lyrics no longer turns itself off in songs with breaks
+- Online list: click "3 online" at the top to see who is there and who is playing
+- You decide: the launcher asks once whether you want to be listed with your name
+- Anyone who closes the launcher is no longer counted right away
 
 ## What it can do
 

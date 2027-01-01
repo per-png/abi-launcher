@@ -1,14 +1,16 @@
 {
-    "version":  "13.2.1",
-    "datei":  "AbiLauncher-13.2.1.exe",
-    "sha256":  "7628F4ECE066909B0099AB5DE0EA60572C8E84C89B7368DFCDD185101E1DFA8E",
-    "groesse":  7949312,
+    "version":  "13.3.0",
+    "datei":  "AbiLauncher-13.3.0.exe",
+    "sha256":  "F279A8AD7967AE3133B7931BF8175BCCFC37663BF48E095334B1F4EE094A35FA",
+    "groesse":  7985664,
     "neu":  [
-                "Neu verbinden steht nicht mehr im Esc-Menü, nur noch nach einem Rauswurf",
-                "Sky Lyrics schaltet sich bei Liedern mit Pausen nicht mehr ab"
+                "Online-Liste: Klick oben auf „3 online“ und sieh, wer gerade da ist und wer spielt",
+                "Du entscheidest selbst: Der Launcher fragt einmal, ob du mit Namen dabei sein willst",
+                "Wer den Launcher schließt, zählt sofort nicht mehr mit"
             ],
     "new":  [
-                "Reconnect is no longer in the Esc menu, only after you were kicked",
-                "Sky Lyrics no longer turns itself off in songs with breaks"
+                "Online list: click \"3 online\" at the top to see who is there and who is playing",
+                "You decide: the launcher asks once whether you want to be listed with your name",
+                "Anyone who closes the launcher is no longer counted right away"
             ]
 }
