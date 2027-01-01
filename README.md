@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 12.1.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-12.1.0.exe)
+## [Download version 13.0.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.0.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,14 +14,16 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 12.1.0
+## New in 13.0.0
 
-- Signing in opens again, even if you open it several times in a row
-- Drop Tweaks: choose items or hotbar slots that you cannot lose with the drop key
-- Another font for all of Minecraft: cursive, handwriting, comic and more, or your own
-- Resource packs from servers always stay visible, even with your own packs and colours
-- Abi Launcher is in the start menu, you can find it with Windows search
-- New pages in the settings: updates with all news, terms of service, privacy policy, imprint and licences
+- Easy Change: bring over your profiles and modpacks from NoRisk, Modrinth, CurseForge, Lunar, Feather and more under Profiles and "New"
+- In the game you can choose another profile or modpack in the Abi menu
+- Modpacks load their mods again, even when you change the Minecraft version
+- New profile page: mods as cards, plus worlds, screenshots, logs and your servers
+- Sky Lyrics: words appear one by one at different places in the sky
+- Realistic Water only goes as far as the loaded chunks
+- Render distance up to 128 chunks
+- Wavey Capes: your cape moves softly and realistically
 
 ## What it can do
 

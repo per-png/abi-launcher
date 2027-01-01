@@ -1,22 +1,26 @@
 {
-    "version":  "12.1.0",
-    "datei":  "AbiLauncher-12.1.0.exe",
-    "sha256":  "E2A7B9BC0924E6FDB02C7A4DCEC812C56791779182039D777F72F4350E54F18F",
-    "groesse":  3433472,
+    "version":  "13.0.0",
+    "datei":  "AbiLauncher-13.0.0.exe",
+    "sha256":  "7E783F3167704C0C5525E3B6ACFB13E6A0DA5EA8B3520E727A777AA55A71DDCB",
+    "groesse":  7885312,
     "neu":  [
-                "Die Anmeldung geht wieder auf, auch wenn du sie mehrmals hintereinander öffnest",
-                "Drop Tweaks: Wähle Items oder Plätze in der Hotbar, die du mit der Wegwerf-Taste nicht verlieren kannst",
-                "Andere Schrift für ganz Minecraft: Schreibschrift, Handschrift, Comic und mehr oder deine eigene",
-                "Ressourcenpakete von Servern bleiben immer sichtbar, auch mit eigenen Paketen und Farben",
-                "Der Abi Launcher steht im Startmenü, du findest ihn über die Windows-Suche",
-                "Neue Seiten in den Einstellungen: Updates mit allen Neuigkeiten, Nutzungsbedingungen, Datenschutz, Impressum und Lizenzen"
+                "Easy Change: Übernimm deine Profile und Modpacks aus NoRisk, Modrinth, CurseForge, Lunar, Feather und mehr unter Profile und „Neu“",
+                "Im Spiel wählst du im Abi-Menü ein anderes Profil oder Modpack aus",
+                "Modpacks laden ihre Mods wieder, auch wenn du die Minecraft-Version wechselst",
+                "Neue Profilseite: Mods als Karten, dazu Welten, Screenshots, Logs und deine Server",
+                "Sky Lyrics: Die Wörter erscheinen einzeln an verschiedenen Stellen am Himmel",
+                "Realistic Water geht nur noch so weit wie die geladenen Chunks",
+                "Sichtweite bis 128 Chunks",
+                "Wavey Capes: Dein Umhang weht weich und realistisch"
             ],
     "new":  [
-                "Signing in opens again, even if you open it several times in a row",
-                "Drop Tweaks: choose items or hotbar slots that you cannot lose with the drop key",
-                "Another font for all of Minecraft: cursive, handwriting, comic and more, or your own",
-                "Resource packs from servers always stay visible, even with your own packs and colours",
-                "Abi Launcher is in the start menu, you can find it with Windows search",
-                "New pages in the settings: updates with all news, terms of service, privacy policy, imprint and licences"
+                "Easy Change: bring over your profiles and modpacks from NoRisk, Modrinth, CurseForge, Lunar, Feather and more under Profiles and \"New\"",
+                "In the game you can choose another profile or modpack in the Abi menu",
+                "Modpacks load their mods again, even when you change the Minecraft version",
+                "New profile page: mods as cards, plus worlds, screenshots, logs and your servers",
+                "Sky Lyrics: words appear one by one at different places in the sky",
+                "Realistic Water only goes as far as the loaded chunks",
+                "Render distance up to 128 chunks",
+                "Wavey Capes: your cape moves softly and realistically"
             ]
 }
