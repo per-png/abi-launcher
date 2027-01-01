@@ -1,16 +1,16 @@
 {
-    "version":  "13.4.0",
-    "datei":  "AbiLauncher-13.4.0.exe",
-    "sha256":  "1FB63763200CC20223619BDADB2AE524C81710A413E5F52DD66AF403CC9AAD08",
-    "groesse":  8037888,
+    "version":  "13.5.0",
+    "datei":  "AbiLauncher-13.5.0.exe",
+    "sha256":  "415341623F8EDF056D2E874C4BEDFC7D724F72B4E6046A5EE2188DC4D5C29BCB",
+    "groesse":  8168448,
     "neu":  [
-                "Realistic Weather: Pfützen spiegeln jetzt wirklich, was um dich herum ist, auch Häuser, Spieler und Tiere",
-                "Neu: komplett glänzender Boden, auf Wunsch auch ohne Regen und drinnen",
-                "Unter Dächern hört der nasse Boden nicht mehr eckig auf, sondern läuft weich ein Stück hinein"
+                "Super Cars: 565 Autos kostenlos zum Hinstellen und Fahren, im Menü unter „Cosmetics“",
+                "Mit Suche, zum Beispiel nach Huracán oder 911, und 15 Farben für den Lack",
+                "Mit G steigst du ein und aus. Du fährst so schnell, wie du läufst"
             ],
     "new":  [
-                "Realistic Weather: puddles now really reflect what is around you, including houses, players and animals",
-                "New: completely shiny ground, if you like also without rain and indoors",
-                "Under roofs the wet ground no longer stops with a hard edge but fades in softly"
+                "Super Cars: 565 cars to place and drive for free, in the menu under \"Cosmetics\"",
+                "With a search, for example for Huracán or 911, and 15 paint colours",
+                "Press G to get in and out. You drive as fast as you walk"
             ]
 }

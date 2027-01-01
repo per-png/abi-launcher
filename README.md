@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.4.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.4.0.exe)
+## [Download version 13.5.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.5.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,11 +14,11 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.4.0
+## New in 13.5.0
 
-- Realistic Weather: puddles now really reflect what is around you, including houses, players and animals
-- New: completely shiny ground, if you like also without rain and indoors
-- Under roofs the wet ground no longer stops with a hard edge but fades in softly
+- Super Cars: 565 cars to place and drive for free, in the menu under "Cosmetics"
+- With a search, for example for Huracán or 911, and 15 paint colours
+- Press G to get in and out. You drive as fast as you walk
 
 ## What it can do
 
