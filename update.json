@@ -1,16 +1,14 @@
 {
-    "version":  "13.3.0",
-    "datei":  "AbiLauncher-13.3.0.exe",
-    "sha256":  "F279A8AD7967AE3133B7931BF8175BCCFC37663BF48E095334B1F4EE094A35FA",
-    "groesse":  7985664,
+    "version":  "13.3.1",
+    "datei":  "AbiLauncher-13.3.1.exe",
+    "sha256":  "A6EF8318811196ABE73C8211B57ECDBBE6977AFAE583DD2970830B9738427A74",
+    "groesse":  7990272,
     "neu":  [
-                "Online-Liste: Klick oben auf „3 online“ und sieh, wer gerade da ist und wer spielt",
-                "Du entscheidest selbst: Der Launcher fragt einmal, ob du mit Namen dabei sein willst",
-                "Wer den Launcher schließt, zählt sofort nicht mehr mit"
+                "Dein Cape ist nach dem Erstellen sofort im Shop, ohne Prüfung",
+                "Stimmt mit einem Cape etwas nicht, klick auf „Melden“. Nach zwei Meldungen verschwindet es, bis es geprüft ist"
             ],
     "new":  [
-                "Online list: click \"3 online\" at the top to see who is there and who is playing",
-                "You decide: the launcher asks once whether you want to be listed with your name",
-                "Anyone who closes the launcher is no longer counted right away"
+                "Your cape is in the shop right after you create it, without a check",
+                "If something is wrong with a cape, click \"Report\". After two reports it disappears until it has been checked"
             ]
 }

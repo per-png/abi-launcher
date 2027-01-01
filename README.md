@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.3.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.3.0.exe)
+## [Download version 13.3.1](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.3.1.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,11 +14,10 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.3.0
+## New in 13.3.1
 
-- Online list: click "3 online" at the top to see who is there and who is playing
-- You decide: the launcher asks once whether you want to be listed with your name
-- Anyone who closes the launcher is no longer counted right away
+- Your cape is in the shop right after you create it, without a check
+- If something is wrong with a cape, click "Report". After two reports it disappears until it has been checked
 
 ## What it can do
 
