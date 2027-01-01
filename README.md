@@ -4,7 +4,9 @@
 
 A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, with a döner man.
 
-## [Download version 12.0.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-12.0.0.exe)
+**NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
+
+## [Download version 12.1.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-12.1.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -12,14 +14,14 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 12.0.0
+## New in 12.1.0
 
-- New profiles page: cards with Play and Mods, groups, search, sorting and your servers next to it
-- Every profile has an icon: pick a block, an item, a symbol or your own picture
-- The döner shop on the home page is now drawn smoothly instead of in pixels
-- Settings, Design: font and home page in pixel or clean style
-- Much more colour in the launcher and in the in-game menu
-- The game no longer restarts by itself after installing a mod, only when you click the button
+- Signing in opens again, even if you open it several times in a row
+- Drop Tweaks: choose items or hotbar slots that you cannot lose with the drop key
+- Another font for all of Minecraft: cursive, handwriting, comic and more, or your own
+- Resource packs from servers always stay visible, even with your own packs and colours
+- Abi Launcher is in the start menu, you can find it with Windows search
+- New pages in the settings: updates with all news, terms of service, privacy policy, imprint and licences
 
 ## What it can do
 
@@ -33,7 +35,7 @@ Later versions arrive as updates right inside the launcher.
 - Search, install and turn on resource packs in the game from Modrinth, PVPRP and GitHub, also by game mode such as Crystal, Mace or Bedwars. Other pack sites open in your browser, and the game picks up the downloaded pack. Mods too, they load with the next start or with one click on "Restart now"
 - Customize: recolour any item or block, or take its look from another pack
 - Client menu on right Shift with search: zoom, fullbright, colours of the whole picture, custom skies, realistic water up to 1000 blocks, realistic rain and snow, own weather, volume for every single sound, totem size, hitboxes, particles, unlimited FPS, kill effects, item sizes, your own F3 and movable HUD
-- Auto Reconnect after a kick, Pop Chams, Clean Break Animation, Clean Hit, FPS Tweaks and Sky Lyrics, which writes the lyrics of the song you are playing into the sky
+- Auto Reconnect after a kick, Drop Tweaks, another font for all of Minecraft, Pop Chams, Clean Break Animation, Clean Hit, FPS Tweaks and Sky Lyrics, which writes the lyrics of the song you are playing into the sky
 - Cosmetics: döner man skin with hat and hands in 3D, Abi capes, a döner on your back and 30 emotes. Visible to everyone nearby who also plays with Abi Launcher
 - Search and install mods, resource packs and shaders
 - Back up worlds and start them directly, join servers directly
