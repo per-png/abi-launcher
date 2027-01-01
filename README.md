@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.0.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.0.0.exe)
+## [Download version 13.1.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.1.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,16 +14,14 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.0.0
+## New in 13.1.0
 
-- Easy Change: bring over your profiles and modpacks from NoRisk, Modrinth, CurseForge, Lunar, Feather and more under Profiles and "New"
-- In the game you can choose another profile or modpack in the Abi menu
-- Modpacks load their mods again, even when you change the Minecraft version
-- New profile page: mods as cards, plus worlds, screenshots, logs and your servers
-- Sky Lyrics: words appear one by one at different places in the sky
-- Realistic Water only goes as far as the loaded chunks
-- Render distance up to 128 chunks
-- Wavey Capes: your cape moves softly and realistically
+- Abi Coins: earn them with quests under "Capes", only by playing, not for money
+- Knife skins for Abi Coins: 21 knives such as karambit, butterfly and katana in 12 designs each, press R to spin them
+- Cape shop: turn a picture into your own cape, set the price and earn coins when someone buys it
+- The top corner shows how many people have Abi Launcher open right now
+- "Reconnect" is now also in the Esc menu and after every lost connection
+- Sky Lyrics: words stay fixed in the sky, no longer appear too early, and old ones disappear
 
 ## What it can do
 
