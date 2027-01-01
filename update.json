@@ -1,28 +1,16 @@
 {
-    "version":  "11.0.0",
-    "datei":  "AbiLauncher-11.0.0.exe",
-    "sha256":  "B76CD13626D6C4852ADBE1F9136B1DBA03483EE130F71530E75EE2C0FD552AD8",
-    "groesse":  3226624,
+    "version":  "11.1.0",
+    "datei":  "AbiLauncher-11.1.0.exe",
+    "sha256":  "82D603CC439B623DEDB6A9B5E70A6C4BFBF7B426C08D81D5F0A4046EBBA5AFCC",
+    "groesse":  3256832,
     "neu":  [
-                "Neues Döner-Design: dein Skin steht in 3D neben der Dönerbude, mit eigener Pixelschrift, großem Startknopf und Servern mit Ping",
-                "Auto Reconnect: nach einem Kick geht es nach 3, 10, 20 und 20 Sekunden von selbst zurück",
-                "Sky Lyrics: der Text von deinem Spotify-Lied steht am Himmel, in Regenbogenfarben und mit vielen Einstellungen",
-                "Clean Break Animation mit 9 Arten, auch auf Schnee und Wasser zu sehen, und Clean Hit mit 6 Schlagarten",
-                "Schnee und Nässe liegen viel schneller und bis zu 32 Chunks weit",
-                "FPS Tweaks: schaltet Unnötiges ab und stellt beim Ausschalten alles zurück",
-                "Sieben neue neblige und düstere Himmel",
-                "Packs von Modrinth, PVPRP und GitHub, andere Seiten öffnen sich im Browser",
-                "Nach dem Installieren einer Mod startet das Spiel von selbst neu und geht zurück auf den Server"
+                "Pop Chams: Poppt ein Gegner, bleibt seine Figur mit Umrandung in deiner Farbe stehen. Farben, Dauer, Dicke und Bewegung stellst du ein",
+                "Clean Hit schlägt wieder wie früher, mit jedem Item, und dreht das Item nicht mehr schräg zur Seite",
+                "Neuer Schlag: Gerade nach unten"
             ],
     "new":  [
-                "New döner design: your skin stands in 3D next to the döner shop, with our own pixel font, a big play button and servers with ping",
-                "Auto Reconnect: after a kick you go back automatically after 3, 10, 20 and 20 seconds",
-                "Sky Lyrics: the lyrics of your Spotify song appear in the sky, in rainbow colours and with many settings",
-                "Clean Break Animation with 9 styles, visible on snow and water too, and Clean Hit with 6 swing styles",
-                "Snow and wet ground appear much faster and up to 32 chunks away",
-                "FPS Tweaks: turns off what you do not need and restores everything when you turn it off",
-                "Seven new foggy and gloomy skies",
-                "Packs from Modrinth, PVPRP and GitHub, other sites open in your browser",
-                "After installing a mod the game restarts by itself and goes back to the server"
+                "Pop Chams: when an enemy pops a totem, their figure stays behind with an outline in your colour. Set colours, duration, width and motion",
+                "Clean Hit swings the classic way again with any item and no longer twists it sideways",
+                "New hit style: Straight down"
             ]
 }

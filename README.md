@@ -4,7 +4,7 @@
 
 A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, with a döner man.
 
-## [Download version 11.0.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-11.0.0.exe)
+## [Download version 11.1.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-11.1.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -12,17 +12,11 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 11.0.0
+## New in 11.1.0
 
-- New döner design: your skin stands in 3D next to the döner shop, with our own pixel font, a big play button and servers with ping
-- Auto Reconnect: after a kick you go back automatically after 3, 10, 20 and 20 seconds
-- Sky Lyrics: the lyrics of your Spotify song appear in the sky, in rainbow colours and with many settings
-- Clean Break Animation with 9 styles, visible on snow and water too, and Clean Hit with 6 swing styles
-- Snow and wet ground appear much faster and up to 32 chunks away
-- FPS Tweaks: turns off what you do not need and restores everything when you turn it off
-- Seven new foggy and gloomy skies
-- Packs from Modrinth, PVPRP and GitHub, other sites open in your browser
-- After installing a mod the game restarts by itself and goes back to the server
+- Pop Chams: when an enemy pops a totem, their figure stays behind with an outline in your colour. Set colours, duration, width and motion
+- Clean Hit swings the classic way again with any item and no longer twists it sideways
+- New hit style: Straight down
 
 ## What it can do
 
@@ -36,7 +30,7 @@ Later versions arrive as updates right inside the launcher.
 - Search, install and turn on resource packs in the game from Modrinth, PVPRP and GitHub, also by game mode such as Crystal, Mace or Bedwars. Other pack sites open in your browser, and the game picks up the downloaded pack. Mods too, with an automatic restart
 - Customize: recolour any item or block, or take its look from another pack
 - Client menu on right Shift with search: zoom, fullbright, colours of the whole picture, custom skies, realistic water up to 1000 blocks, realistic rain and snow, own weather, volume for every single sound, totem size, hitboxes, particles, unlimited FPS, kill effects, item sizes, your own F3 and movable HUD
-- Auto Reconnect after a kick, Clean Break Animation, Clean Hit, FPS Tweaks and Sky Lyrics, which writes the lyrics of the song you are playing into the sky
+- Auto Reconnect after a kick, Pop Chams, Clean Break Animation, Clean Hit, FPS Tweaks and Sky Lyrics, which writes the lyrics of the song you are playing into the sky
 - Cosmetics: döner man skin with hat and hands in 3D, Abi capes, a döner on your back and 30 emotes. Visible to everyone nearby who also plays with Abi Launcher
 - Search and install mods, resource packs and shaders
 - Back up worlds and start them directly, join servers directly
