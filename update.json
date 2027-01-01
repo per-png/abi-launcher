@@ -1,16 +1,18 @@
 {
-    "version":  "13.6.0",
-    "datei":  "AbiLauncher-13.6.0.exe",
-    "sha256":  "7748048799B1584F52C9A7FD6D4623F7A9D990B627292677FED6ED8A5A25FA26",
-    "groesse":  8282624,
+    "version":  "13.7.0",
+    "datei":  "AbiLauncher-13.7.0.exe",
+    "sha256":  "42037787DE617285087C59334944B6482EB051C14DE4AC8B313AC0DB0934AC28",
+    "groesse":  8381952,
     "neu":  [
-                "Neues 3D-Startbild: Dönermann, Porsche 911 und Kirschblüten am Wasser, Himmel nach deiner Uhrzeit",
-                "Super Cars viel näher am Original, Größe ganz oben einstellbar",
-                "Andere mit Abi Launcher sehen dein Auto"
+                "Neue Seite „Skin“: Skin wechseln und Minecraft-Namen ändern",
+                "Super Cars viel realistischer, mit Innenraum und echtem Lackglanz",
+                "Porsche 911 GT3 RS neu gebaut, Heckspoiler an jedem Auto",
+                "Fahren nur noch, wenn du es einschaltest"
             ],
     "new":  [
-                "New 3D title screen: kebab man, Porsche 911 and cherry blossoms by the water, sky follows your time of day",
-                "Super Cars much closer to the originals, size adjustable right at the top",
-                "Others with Abi Launcher see your car"
+                "New \"Skin\" page: change your skin and your Minecraft name",
+                "Super Cars much more realistic, with interior and real paint gloss",
+                "Porsche 911 GT3 RS rebuilt, rear spoiler on every car",
+                "Driving only if you turn it on"
             ]
 }
