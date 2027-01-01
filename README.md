@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.3.1](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.3.1.exe)
+## [Download version 13.3.2](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.3.2.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,10 +14,10 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.3.1
+## New in 13.3.2
 
-- Your cape is in the shop right after you create it, without a check
-- If something is wrong with a cape, click "Report". After two reports it disappears until it has been checked
+- Sky Lyrics: words now follow the pace of the song and no longer lag behind
+- Sky Lyrics: words are much closer together, even while you walk
 
 ## What it can do
 

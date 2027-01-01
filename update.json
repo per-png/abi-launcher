@@ -1,14 +1,14 @@
 {
-    "version":  "13.3.1",
-    "datei":  "AbiLauncher-13.3.1.exe",
-    "sha256":  "A6EF8318811196ABE73C8211B57ECDBBE6977AFAE583DD2970830B9738427A74",
-    "groesse":  7990272,
+    "version":  "13.3.2",
+    "datei":  "AbiLauncher-13.3.2.exe",
+    "sha256":  "FDCCD0950C23077A5FD2C47537670DCA59EEB007F99D5F4BB2217392B4E19A99",
+    "groesse":  8003584,
     "neu":  [
-                "Dein Cape ist nach dem Erstellen sofort im Shop, ohne Prüfung",
-                "Stimmt mit einem Cape etwas nicht, klick auf „Melden“. Nach zwei Meldungen verschwindet es, bis es geprüft ist"
+                "Sky Lyrics: Die Wörter kommen jetzt im Tempo des Lieds und hinken nicht mehr hinterher",
+                "Sky Lyrics: Die Wörter stehen viel enger zusammen, auch wenn du läufst"
             ],
     "new":  [
-                "Your cape is in the shop right after you create it, without a check",
-                "If something is wrong with a cape, click \"Report\". After two reports it disappears until it has been checked"
+                "Sky Lyrics: words now follow the pace of the song and no longer lag behind",
+                "Sky Lyrics: words are much closer together, even while you walk"
             ]
 }
