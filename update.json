@@ -1,16 +1,22 @@
 {
-    "version":  "11.1.0",
-    "datei":  "AbiLauncher-11.1.0.exe",
-    "sha256":  "82D603CC439B623DEDB6A9B5E70A6C4BFBF7B426C08D81D5F0A4046EBBA5AFCC",
-    "groesse":  3256832,
+    "version":  "12.0.0",
+    "datei":  "AbiLauncher-12.0.0.exe",
+    "sha256":  "D0746DF5DB3D145165CFE260599AEA37137D283D4D0375936289C033317A3C3D",
+    "groesse":  3335168,
     "neu":  [
-                "Pop Chams: Poppt ein Gegner, bleibt seine Figur mit Umrandung in deiner Farbe stehen. Farben, Dauer, Dicke und Bewegung stellst du ein",
-                "Clean Hit schlägt wieder wie früher, mit jedem Item, und dreht das Item nicht mehr schräg zur Seite",
-                "Neuer Schlag: Gerade nach unten"
+                "Neue Profilseite: Karten mit Spielen und Mods, Gruppen, Suche, Sortieren und deine Server daneben",
+                "Jedes Profil hat ein Icon: Nimm einen Block, einen Gegenstand, ein Symbol oder ein eigenes Bild",
+                "Die Dönerbude auf der Startseite ist jetzt glatt gezeichnet statt pixelig",
+                "Einstellungen, Design: Schrift und Startseite pixelig oder clean",
+                "Viel mehr Farbe im Launcher und im Menü im Spiel",
+                "Nach dem Installieren einer Mod startet das Spiel nicht mehr von selbst neu, nur noch wenn du es anklickst"
             ],
     "new":  [
-                "Pop Chams: when an enemy pops a totem, their figure stays behind with an outline in your colour. Set colours, duration, width and motion",
-                "Clean Hit swings the classic way again with any item and no longer twists it sideways",
-                "New hit style: Straight down"
+                "New profiles page: cards with Play and Mods, groups, search, sorting and your servers next to it",
+                "Every profile has an icon: pick a block, an item, a symbol or your own picture",
+                "The döner shop on the home page is now drawn smoothly instead of in pixels",
+                "Settings, Design: font and home page in pixel or clean style",
+                "Much more colour in the launcher and in the in-game menu",
+                "The game no longer restarts by itself after installing a mod, only when you click the button"
             ]
 }
