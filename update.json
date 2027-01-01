@@ -1,22 +1,16 @@
 {
-    "version":  "13.1.0",
-    "datei":  "AbiLauncher-13.1.0.exe",
-    "sha256":  "9DDC8C9E3E449526D677BE5BEBA3C19379D771B149072C19C0A36B2219EF494B",
-    "groesse":  7894528,
+    "version":  "13.2.0",
+    "datei":  "AbiLauncher-13.2.0.exe",
+    "sha256":  "52CF223C28283C924A9F559EE9EA48A02AD9BB0927B197E1E8FD669268EC2B29",
+    "groesse":  7949824,
     "neu":  [
-                "Abi Coins: Verdiene sie mit Quests unter „Capes“, nur durch Spielen, nicht für Geld",
-                "Messer-Skins für Abi Coins: 21 Messer wie Karambit, Butterfly und Katana in je 12 Designs, mit R drehst du sie",
-                "Cape-Shop: Mach aus einem Bild dein eigenes Cape, leg den Preis fest und verdiene Coins, wenn es jemand kauft",
-                "Oben in der Ecke siehst du, wie viele gerade den Abi Launcher offen haben",
-                "„Neu verbinden“ gibt es jetzt auch im Esc-Menü und nach jedem Verbindungsabbruch",
-                "Sky Lyrics: Wörter bleiben fest am Himmel, kommen nicht mehr zu früh, und alte verschwinden"
+                "Pixel Items: Such dir irgendein Item aus und mal es Pixel für Pixel neu",
+                "Eigene Bilder vom PC einfach ins Fenster ziehen",
+                "Auch Blöcke, Truhen, Rüstungen und bewegte Items"
             ],
     "new":  [
-                "Abi Coins: earn them with quests under \"Capes\", only by playing, not for money",
-                "Knife skins for Abi Coins: 21 knives such as karambit, butterfly and katana in 12 designs each, press R to spin them",
-                "Cape shop: turn a picture into your own cape, set the price and earn coins when someone buys it",
-                "The top corner shows how many people have Abi Launcher open right now",
-                "\"Reconnect\" is now also in the Esc menu and after every lost connection",
-                "Sky Lyrics: words stay fixed in the sky, no longer appear too early, and old ones disappear"
+                "Pixel Items: pick any item and repaint it pixel by pixel",
+                "Drag your own pictures from your PC into the window",
+                "Blocks, chests, armour and animated items too"
             ]
 }
