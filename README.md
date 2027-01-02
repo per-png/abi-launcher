@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.7.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.7.0.exe)
+## [Download version 13.8.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.8.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,12 +14,11 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.7.0
+## New in 13.8.0
 
-- New "Skin" page: change your skin and your Minecraft name
-- Super Cars much more realistic, with interior and real paint gloss
-- Porsche 911 GT3 RS rebuilt, rear spoiler on every car
-- Driving only if you turn it on
+- Title screen with a real kebab shop, a new man, Porsche and Lamborghini taking turns
+- In first person you now sit in the cockpit of the car
+- Lamborghinis built more exactly, dent in the bonnet gone
 
 ## What it can do
 

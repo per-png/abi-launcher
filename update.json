@@ -1,18 +1,16 @@
 {
-    "version":  "13.7.0",
-    "datei":  "AbiLauncher-13.7.0.exe",
-    "sha256":  "42037787DE617285087C59334944B6482EB051C14DE4AC8B313AC0DB0934AC28",
-    "groesse":  8381952,
+    "version":  "13.8.0",
+    "datei":  "AbiLauncher-13.8.0.exe",
+    "sha256":  "311A876DE876C399F9AFF7540294568FCD7116E7893E5BD218A340A1B81C86A8",
+    "groesse":  8434176,
     "neu":  [
-                "Neue Seite „Skin“: Skin wechseln und Minecraft-Namen ändern",
-                "Super Cars viel realistischer, mit Innenraum und echtem Lackglanz",
-                "Porsche 911 GT3 RS neu gebaut, Heckspoiler an jedem Auto",
-                "Fahren nur noch, wenn du es einschaltest"
+                "Startbild mit richtigem Döner-Laden, neuem Mann, Porsche und Lamborghini im Wechsel",
+                "Im Auto sitzt du in der Ich-Perspektive jetzt im Cockpit",
+                "Lamborghinis genauer gebaut, Delle auf der Haube weg"
             ],
     "new":  [
-                "New \"Skin\" page: change your skin and your Minecraft name",
-                "Super Cars much more realistic, with interior and real paint gloss",
-                "Porsche 911 GT3 RS rebuilt, rear spoiler on every car",
-                "Driving only if you turn it on"
+                "Title screen with a real kebab shop, a new man, Porsche and Lamborghini taking turns",
+                "In first person you now sit in the cockpit of the car",
+                "Lamborghinis built more exactly, dent in the bonnet gone"
             ]
 }
