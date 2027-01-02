@@ -1,16 +1,16 @@
 {
-    "version":  "13.8.0",
-    "datei":  "AbiLauncher-13.8.0.exe",
-    "sha256":  "311A876DE876C399F9AFF7540294568FCD7116E7893E5BD218A340A1B81C86A8",
-    "groesse":  8434176,
+    "version":  "13.9.0",
+    "datei":  "AbiLauncher-13.9.0.exe",
+    "sha256":  "F3AA1CFC3A64DB418CBDC556ED6D93DABCC0D6DE85E7C3B754A9873B42A49C8F",
+    "groesse":  8491520,
     "neu":  [
-                "Startbild mit richtigem Döner-Laden, neuem Mann, Porsche und Lamborghini im Wechsel",
-                "Im Auto sitzt du in der Ich-Perspektive jetzt im Cockpit",
-                "Lamborghinis genauer gebaut, Delle auf der Haube weg"
+                "Streamer-Modus: Beleidigungen verschwinden aus Chat, Sky Lyrics und Voice-Chat",
+                "Der Mann im Döner-Laden sieht aus wie Abi aus dem Logo",
+                "Autos kantiger, näher am Original und größer"
             ],
     "new":  [
-                "Title screen with a real kebab shop, a new man, Porsche and Lamborghini taking turns",
-                "In first person you now sit in the cockpit of the car",
-                "Lamborghinis built more exactly, dent in the bonnet gone"
+                "Streamer mode: insults disappear from chat, Sky Lyrics and voice chat",
+                "The man in the kebab shop looks like Abi from the logo",
+                "Cars sharper, closer to the originals and bigger"
             ]
 }
