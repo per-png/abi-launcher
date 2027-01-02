@@ -1,16 +1,16 @@
 {
-    "version":  "13.9.0",
-    "datei":  "AbiLauncher-13.9.0.exe",
-    "sha256":  "F3AA1CFC3A64DB418CBDC556ED6D93DABCC0D6DE85E7C3B754A9873B42A49C8F",
-    "groesse":  8491520,
+    "version":  "13.10.0",
+    "datei":  "AbiLauncher-13.10.0.exe",
+    "sha256":  "87325A0B6CB577EC971375239313A76AB527F76689E267F4ACAD5CF419C46FDC",
+    "groesse":  8513536,
     "neu":  [
-                "Streamer-Modus: Beleidigungen verschwinden aus Chat, Sky Lyrics und Voice-Chat",
-                "Der Mann im Döner-Laden sieht aus wie Abi aus dem Logo",
-                "Autos kantiger, näher am Original und größer"
+                "Neues Menü im Glas-Look mit Startmenü und Kacheln, im Menü-Design umstellbar",
+                "Alle Regler mit Feld zum Eintippen und Zurücksetzen",
+                "Color Tweaks in feineren Schritten"
             ],
     "new":  [
-                "Streamer mode: insults disappear from chat, Sky Lyrics and voice chat",
-                "The man in the kebab shop looks like Abi from the logo",
-                "Cars sharper, closer to the originals and bigger"
+                "New glass look for the menu with start menu and tiles, adjustable in menu design",
+                "All sliders with a field to type in and reset",
+                "Color Tweaks in finer steps"
             ]
 }

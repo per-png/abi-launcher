@@ -6,7 +6,7 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-## [Download version 13.9.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.9.0.exe)
+## [Download version 13.10.0](https://github.com/per-png/abi-launcher/raw/main/AbiLauncher-13.10.0.exe)
 
 1. Download the file and put it somewhere permanent, for example on your desktop.
 2. Double-click it. The launcher is not signed, so Windows may warn you about an unknown app the first time.
@@ -14,11 +14,11 @@ A launcher for Minecraft: Java Edition on Windows 10 and 11. No cheats, no ads, 
 
 Later versions arrive as updates right inside the launcher.
 
-## New in 13.9.0
+## New in 13.10.0
 
-- Streamer mode: insults disappear from chat, Sky Lyrics and voice chat
-- The man in the kebab shop looks like Abi from the logo
-- Cars sharper, closer to the originals and bigger
+- New glass look for the menu with start menu and tiles, adjustable in menu design
+- All sliders with a field to type in and reset
+- Color Tweaks in finer steps
 
 ## What it can do
 
